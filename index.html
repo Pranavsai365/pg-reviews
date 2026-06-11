@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rate Our PGs</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    text-align:center;
+    min-height:100vh;
+
+    background: linear-gradient(
+        135deg,
+        #fff9c4,
+        #fff59d,
+        #fff176,
+        #ffee58
+    );
+
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    max-width:750px;
+    margin:40px auto;
+    padding:20px;
+}
+
+h1{
+    color:#4e3b00;
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#5d4a00;
+    font-size:18px;
+    margin-bottom:35px;
+}
+
+/* Location cards */
+
+.card{
+    background:rgba(255,255,255,0.55);
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+    padding:25px;
+    margin:20px 0;
+
+    border:2px solid rgba(255,255,255,0.4);
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.12);
+
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:
+    0 12px 30px rgba(0,0,0,0.18);
+}
+
+.card h2{
+    color:#5d4a00;
+    margin-bottom:10px;
+}
+
+.stars{
+    font-size:28px;
+    color:#ffb300;
+    margin:12px 0;
+}
+
+/* Review Button */
+
+.btn{
+    display:inline-block;
+    background:#f9a825;
+    color:white;
+    text-decoration:none;
+    padding:12px 28px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#f57f17;
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    margin-top:40px;
+    background:rgba(255,255,255,0.45);
+    padding:15px;
+    border-radius:15px;
+    color:#5d4a00;
+    font-weight:bold;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⭐ Rate Our PGs</h1>
+    <p class="subtitle">
+        Your feedback helps us improve our service.
+        Please take a moment to rate your experience.
+    </p>
+
+    <div class="card">
+        <h2>CK Boys PG</h2>
+        <div class="stars">★★★★★</div>
+        <a class="btn"
+           href="https://maps.app.goo.gl/FDwgJABdqTWVRhA9A"
+           target="_blank">
+           Leave a Review
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>Keshav Five Star PG for Boys</h2>
+        <div class="stars">★★★★★</div>
+        <a class="btn"
+           href="https://maps.app.goo.gl/vXCZqPYwLiD9iEq97"
+           target="_blank">
+           Leave a Review
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>KESHVA BOYS PG</h2>
+        <div class="stars">★★★★★</div>
+        <a class="btn"
+           href="https://maps.app.goo.gl/VF1MBsoCxYeHuXcN7"
+           target="_blank">
+           Leave a Review
+        </a>
+    </div>
+
+    <footer>
+        Thank you for your valuable feedback ❤️
+    </footer>
+
+</div>
+
+</body>
+</html>
